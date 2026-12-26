@@ -1,0 +1,19 @@
+SamplePay Dispute and Refund Policy (fictional, for testing only)
+
+Opening a dispute
+A buyer can open a dispute within 90 days of the payment date. Before opening a dispute, the buyer should contact the seller and try to solve the problem directly. A dispute can be opened if the item was not received or if it is very different from the seller's description.
+
+Escalating a dispute
+If the buyer and seller cannot agree, the buyer can escalate the dispute to a claim within 15 days of opening it. A dispute that is not escalated within 15 days is closed automatically. After a claim is filed, SamplePay reviews the evidence and makes a decision.
+
+Evidence
+The seller must respond to a claim within 7 days. For an item not received, the seller should provide a tracking number and proof of delivery. For a damaged or wrong item, the buyer should provide photos.
+
+Refunds
+If the claim is decided for the buyer, the refund includes the item price and the original shipping cost. Refunds are sent to the original payment method within 5 business days. Return shipping costs are paid by the buyer.
+
+Items not covered
+Real estate, vehicles, gift cards and cash equivalents are not covered by this policy.
+
+Unauthorized payments
+If you see a payment that you did not approve, report it within 60 days of the statement date and change your password immediately.
